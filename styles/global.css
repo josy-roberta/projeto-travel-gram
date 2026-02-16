@@ -23,5 +23,24 @@
 body {
   font: var(--text);
   color: var(--text-color-secondary);
-  background-color: var(--background-color);
 } 
+
+a {
+   text-decoration: none;/*retira a decoração do link*/
+   color: inherit /*herda a cor do pai*/
+} 
+
+a:hover {
+  color:var(--brand-color);
+  text-decoration: underline;
+}
+
+.container {
+  padding-inline: 32px; /*aplica espaços nos dois lado do eixo x*/
+  max-width: 1280px;
+  margin-inline: auto ; /*alinha automáticos os dois lado do eixo x*/
+}
+
+.bg-surface-color {
+  background-color: var(--surface-color);
+}

@@ -1,0 +1,22 @@
+nav {
+   display: flex;
+    justify-content: space-between; /*serve para colocar o espapaço entre as caixas dentro da nav */
+    align-items: center; /*serve centralizar os lementos no mesmo eixo X */
+
+    line-height: 0; /*retira todos os espaços de altura que pdem estar desregulando a configuração*/
+    padding-block: 20px /* aplica espaço encima e embaixo*/
+}
+
+nav ul {
+  list-style: none;  /*serve para tirar a bolinha do lado da lista */
+  display: flex; /*faz com que o elemente fique um ao lado do outro na lista dentro da nav */
+  align-items: center; /*serve centralizar os lementos no mesmo eixo X */
+  gap: 24px;
+
+  padding-block: 8px;
+}
+
+ nav ul li:last-child img { /*seleciona a última imagem da lista (:last-child) a imagem do perfil da moça  */
+  width: 40px;
+  height: 40px;  
+}
