@@ -1,0 +1,40 @@
+header {
+  padding-block: 32px;
+  font: var(--text-md);
+}
+
+header .container { /*Para colocar um box ao lado do outro no header todo(parte que tem o aviao*/
+  display: flex;
+  justify-content: space-between; /*Para colocar um espaço entre profile e a info que estão dentro do contairner na header*/
+  align-items: center;
+}
+
+#profile { /*Para colocar um box ao lado do outro*/
+  display: flex;
+  gap: 32px;
+}
+
+#profile > div {
+  max-width: 384px;
+}
+
+#profile h1 {
+  font: var(--text-lg);
+  color: var(--text-color-primary);
+  margin-bottom: 8px;
+}
+
+#info { /*se refere a caixa inteira que está a lista*/
+  list-style: none;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* é a distancia entre o elementos,como ele estão em coluna de cima para baixo o espaço é colocada no exo Y*/
+  width: 280px;
+}
+
+#info li { /*se refere apena a lista*/
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
