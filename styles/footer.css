@@ -1,0 +1,9 @@
+footer {
+  display: flex;
+  gap: 24px;
+  padding-block: 24px;
+}
+
+footer span:nth-child(1) { /* seleciona nesse casa o primeiro item dentro do footer onde os valres serão aplicados */
+  margin-right: auto;
+}
